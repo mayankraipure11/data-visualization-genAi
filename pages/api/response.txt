@@ -1,0 +1,110 @@
+sample data :
+
+currency is in indian rupee
+
+| Particulars          | 2023      | 2022      | 2021      | 2020    |
+|----------------------|-----------|-----------|-----------|---------|
+| Equity Share capital | 558.50    | 531.86    | 531.86    | 400     |
+| Total equity         | 9,455.20  | 7,259.67  | 6,026.20  | 4050.14 |
+| Total income         | 41,085.40 | 35,474.10 | 26,749.24 | 3000.45 |
+| PAT                  | 1,584.79  | 1,291.02  | 614.82    | 200     |
+| NAV                  | 136.83    | 109.20    | 90.64     | 34      |
+
+generate a bar chart for total income from 2021 to 2023 in html javascript 
+
+generate a bar chart for profit after tax from 2020 to 2023 in html javascript 
+
+| Car Manufacturers        | Market Share in India (as of February 2022) |
+|--------------------------|---------------------------------------------|
+| Maruti Suzuki            | 44.23%                                      |
+| Hyundai Motor Company    | 14.54%                                      |
+| Tata Motors              | 13.20%                                      |
+| Mahindra &amp; Mahindra  | 9.13%                                       |
+| Kia Corporation          | 5.98%                                       |
+| Toyota Motor Corporation | 2.89%                                       |
+| Honda                    | 2.37%                                       |
+| Renault                  | 2.17%                                       |
+| MG Motor                 | 1.50%                                       |
+| Skoda Auto               | 1.49%                                       |
+
+generate a pie chart for total market share in india by companies in html javascript
+
+> openai-quickstart-node@0.1.0 dev
+> next dev
+ready - started server on 0.0.0.0:3000, url: http://localhost:3000
+info  - Loaded env from C:\Users\I322412\Desktop\dataVisualization-GenAi\openai-quickstart-node\.env
+event - compiled client and server successfully in 1278 ms (150 modules)
+wait  - compiling / (client and server)...
+event - compiled client and server successfully in 347 ms (170 modules)
+wait  - compiling /api/generate (client and server)...
+event - compiled successfully in 145 ms (45 modules)
+response.cho
+undefined
+response.choices
+(1) [{…}]
+0: {index: 0, message: {…}, finish_reason: 'stop'}
+length: 1
+[[Prototype]]: Array(0)
+[[Prototype]]: Object
+response.choices[0]
+{index: 0, message: {…}, finish_reason: 'stop'}
+finish_reason: 'stop'
+index: 0
+message: {role: 'assistant', content: 'Here is an example of how you can create a b…e bars representing the data 10, 20, and 30.'}
+content: 'Here is an example of how you can create a bar chart using the Chart.js library in JavaScript with the given data:\n\nFirst, include the Chart.js library in your HTML file:\n\n```html\n<!DOCTYPE html>\n<html>\n<head>\n    <title>Bar Chart Example</title>\n    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>\n</head>\n<body>\n    <canvas id="myChart"></canvas>\n\n    <script src="script.js"></script>\n</body>\n</html>\n```\n\nNext, create a JavaScript file (e.g., script.js) and add the following code:…a(54, 162, 235, 1)', // Set the border color of the bars\n        borderWidth: 1 // Set the border width of the bars\n    }]\n};\n\n// Create the bar chart\nvar myChart = new Chart(ctx, {\n    type: 'bar',\n    data: data,\n    options: {\n        scales: {\n            y: {\n                beginAtZero: true // Start the y-axis at 0\n            }\n        }\n    }\n});\n```\n\nSave the file and open the HTML file in a web browser. You should see a bar chart with three bars representing the data 10, 20, and 30.'
+role: 'assistant'
+[[Prototype]]: Object
+[[Prototype]]: Object
+response.choices[0].message.content
+'Here is an example of how you can create a bar chart using the Chart.js library in JavaScript with the given data:
+
+First, include the Chart.js library in your HTML file:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bar Chart Example</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <canvas id="myChart"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
+```
+
+Next, create a JavaScript file (e.g., script.js) and add the following code:
+
+```javascript
+// Get the canvas element
+var ctx = document.getElementById('myChart').getContext('2d');
+
+// Define the data for the chart
+var data = {
+    labels: ['Data 1', 'Data 2', 'Data 3'],
+    datasets: [{
+        label: 'Bar Chart',
+        data: [10, 20, 30],
+        backgroundColor: 'rgba(54, 162, 235, 0.5)', // Set the color of the bars
+        borderColor: 'rgba(54, 162, 235, 1)', // Set the border color of the bars
+        borderWidth: 1 // Set the border width of the bars
+    }]
+};
+
+// Create the bar chart
+var myChart = new Chart(ctx, {
+    type: 'bar',
+    data: data,
+    options: {
+        scales: {
+            y: {
+                beginAtZero: true // Start the y-axis at 0
+            }
+        }
+    }
+});
+```
+
+Save the file and open the HTML file in a web browser. You should see a bar chart with three bars representing the data 10, 20, and 30.'

@@ -1,0 +1,46 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <title>Total Income Bar Chart</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <canvas id="totalIncomeChart"></canvas>
+
+  <script>
+    // Chart Data
+    const years = ['2021', '2022', '2023'];
+    const totalIncomeData = [26749.24, 35474.10, 41085.40];
+
+    // Create Bar Chart
+    const ctx = document.getElementById('totalIncomeChart').getContext('2d');
+    new Chart(ctx, {
+      type: 'bar',
+      data: {
+        labels: years,
+        datasets: [{
+          label: 'Total Income',
+          data: totalIncomeData,
+          backgroundColor: 'rgba(0, 123, 255, 0.6)' // Customize bar color as desired
+        }]
+      },
+      options: {
+        scales: {
+          y: {
+            beginAtZero: true
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html> -->
+
+<!DOCTYPE html> 
+<html> <head> <title>Total Equity Bar Chart</title> <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> </head> <body> <canvas id="equityChart"></canvas> <script> 
+// Data for total equity 
+var equityData = { labels: ['2021', '2022', '2023'], datasets: [{ label: 'Total Equity', data: [6026.20, 7259.67, 9455.20], backgroundColor: 'rgba(54, 162, 235, 0.5)', // Blue color 
+borderColor: 'rgba(54, 162, 235, 1)', borderWidth: 1 }] }; // Configuration options 
+var chartOptions = { responsive: true, scales: { y: { beginAtZero: true } } }; // Create the bar chart 
+var equityChart = new Chart(document.getElementById('equityChart'), { type: 'bar', data: equityData, options: chartOptions });
+ </script> </body> </html>

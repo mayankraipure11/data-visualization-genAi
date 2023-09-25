@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Market Share in India</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <canvas id="pieChart"></canvas>
+
+    <script>
+        // Data
+        var companies = ["Maruti Suzuki", "Hyundai Motor Company", "Tata Motors", "Mahindra & Mahindra", "Kia Corporation", "Toyota Motor Corporation", "Honda", "Renault", "MG Motor", "Skoda Auto"];
+        var marketShares = [44.23, 14.54, 13.20, 9.13, 5.98, 2.89, 2.37, 2.17, 1.50, 1.49];
+
+        // Create pie chart
+        var ctx = document.getElementById('pieChart').getContext('2d');
+        var pieChart = new Chart(ctx, {
+            type: 'pie',
+            data: {
+                labels: companies,
+                datasets: [{
+                    data: marketShares,
+                    backgroundColor: [
+                        '#FF6384',
+                        '#36A2EB',
+                        '#FFCE56',
+                        '#FF9F40',
+                        '#4BC0C0',
+                        '#9966FF',
+                        '#FF6384',
+                        '#36A2EB',
+                        '#FFCE56',
+                        '#FF9F40'
+                    ]
+                }]
+            },
+            options: {
+                responsive: true,
+                title: {
+                    display: true,
+                    text: 'Market Share in India (as of February 2022)'
+                }
+            }
+        });
+    </script>
+</body>
+</html>
